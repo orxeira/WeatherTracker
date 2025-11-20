@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="retry">Retry</string>
+    <string name="summary">Summary</string>
+    <string name="feels_like">Feels Like</string>
+    <string name="humidity">Humidity</string>
+    <string name="wind">Wind</string>
+    <string name="precipitation">Precipitation</string>
+    <string name="back">Back</string>
+    <string name="forecast_details">Forecast Details</string>
+
+    <string name="weather_alerts_title">Weather Alerts</string>
+    <string name="alert_sender_prefix">Sent by %s</string>
+    
+    <string name="temp_unit">%d°</string>
+    <string name="percent_unit">%d%%</string>
+    <string name="wind_speed_unit">%.1f m/s</string>
+
+    <string name="icon_url_large">https://openweathermap.org/img/wn/%s@4x.png</string>
+    <string name="icon_url_small">https://openweathermap.org/img/wn/%s@2x.png</string>
+</resources>
