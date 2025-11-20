@@ -39,6 +39,8 @@ android {
 }
 
 dependencies {
+    implementation(project(":core"))
+    implementation(project(":core-ui"))
     implementation(libs.androidx.core.ktx)
     implementation(libs.material)
     implementation(platform(libs.androidx.compose.bom))
@@ -48,12 +50,14 @@ dependencies {
     implementation(libs.androidx.compose.material3)
     implementation(libs.androidx.compose.material.icons.extended)
     implementation(libs.androidx.activity.compose)
-    implementation(project(":core"))
-    implementation(project(":core-ui"))
     implementation(libs.koin.androidx.compose)
     implementation(libs.coil.compose)
     implementation(libs.androidx.palette.ktx)
+
     testImplementation(libs.junit)
+    testImplementation(libs.mockk)
+    testImplementation(libs.turbine)
+    testImplementation(libs.kotlinx.coroutines.test)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(platform(libs.androidx.compose.bom))
